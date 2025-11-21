@@ -2,10 +2,9 @@ package com.unicorn.manager.service;
 
 import com.unicorn.manager.model.Unicorn;
 import com.unicorn.manager.repository.UnicornRepository;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import javax.persistence.EntityNotFoundException;
+import jakarta.persistence.EntityNotFoundException;
 import java.util.List;
 
 @Service
@@ -13,7 +12,6 @@ public class UnicornService {
 
     private final UnicornRepository unicornRepository;
 
-    @Autowired
     public UnicornService(UnicornRepository unicornRepository) {
         this.unicornRepository = unicornRepository;
     }
