@@ -2,12 +2,11 @@ package com.unicorn.manager.controller;
 
 import com.unicorn.manager.model.Unicorn;
 import com.unicorn.manager.service.UnicornService;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 import java.util.List;
 
 @RestController
@@ -16,7 +15,6 @@ public class UnicornController {
 
     private final UnicornService unicornService;
 
-    @Autowired
     public UnicornController(UnicornService unicornService) {
         this.unicornService = unicornService;
     }
